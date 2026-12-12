@@ -1,0 +1,73 @@
+=== CORE KPIs ===
+Total Revenue: 2,296,195.59
+Total Profit: 286,241.42
+Total Line Items: 9,977
+Average Sale Value: 230.15
+Profit Margin %: 12.47%
+Loss-Making Items: 1,869 (18.73%)
+
+=== BY CATEGORY ===
+                       sales       profit  profit_margin  discount
+category                                                          
+Furniture        741306.3133   18421.8137       0.038679  0.174027
+Office Supplies  718735.2440  122364.6608       0.137735  0.157385
+Technology       836154.0330  145454.9481       0.156138  0.132323
+
+=== BY DISCOUNT TIER ===
+                         sales       profit  profit_margin  discount
+discount_tier                                                       
+High (>40%)       1.286287e+05  -99552.3535      -1.088294  0.700161
+Low (1-20%)       8.464328e+05  100754.7755       0.174186  0.196841
+Medium (21-40%)   2.338565e+05  -35805.4067      -0.167126  0.346057
+No Discount (0%)  1.087278e+06  320844.4073       0.340013  0.000000
+
+=== BY REGION ===
+               sales       profit  profit_margin  discount
+region                                                    
+Central  500782.8528   39655.8752      -0.103833  0.240250
+East     678435.1960   91506.3092       0.167130  0.145343
+South    391721.9050   46749.4303       0.163519  0.147253
+West     725255.6365  108329.8079       0.218846  0.109615
+
+=== BY SEGMENT ===
+                    sales       profit  profit_margin  discount
+segment                                                        
+Consumer     1.160833e+06  134007.4413       0.111617  0.158308
+Corporate    7.060701e+05   91954.9798       0.121460  0.158159
+Home Office  4.292927e+05   60279.0015       0.142585  0.147178
+
+=== BY SHIP MODE ===
+                       sales       profit  profit_margin  discount
+ship_mode                                                         
+First Class     3.513805e+05   48953.6561       0.115804  0.164587
+Same Day        1.283217e+05   15871.8869       0.137521  0.152675
+Second Class    4.591770e+05   57446.6516       0.151017  0.138626
+Standard Class  1.357316e+06  163969.2280       0.109558  0.160222
+
+=== BOTTOM 10 SUB-CATEGORIES BY PROFIT ===
+                    sales      profit
+sub_category                         
+Tables        206965.5320 -17725.4811
+Bookcases     114879.9963  -3472.5560
+Supplies       46673.5380  -1189.0995
+Fasteners       3024.2800    949.5182
+Machines      189238.6310   3384.7569
+Labels         12444.9120   5526.3820
+Art            27107.0320   6524.6118
+Envelopes      16476.4020   6964.1767
+Furnishings    91683.0240  13052.7230
+Appliances    107532.1610  18138.0054
+
+=== TOP 10 SUB-CATEGORIES BY PROFIT ===
+                   sales      profit
+sub_category                        
+Copiers       149528.030  55617.8249
+Phones        330007.054  44515.7306
+Accessories   167380.318  41936.6357
+Paper          78224.142  33944.2395
+Binders       203409.169  30228.0003
+Chairs        327777.761  26567.1278
+Storage       223843.608  21278.8264
+Appliances    107532.161  18138.0054
+Furnishings    91683.024  13052.7230
+Envelopes      16476.402   6964.1767
